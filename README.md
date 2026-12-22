@@ -11,7 +11,8 @@
 
 - [VCT-matches-to-iCal](https://github.com/Adamchen566/VCT-matches-to-iCal) · 无畏契约赛程订阅日历,每天自动更新
 - [mahjong_AI](https://github.com/Adamchen566/mahjong_AI) · 四川麻将软件和自己训练的麻将 AI
-- [GameMaster](https://github.com/Adamchen566/GameMaster) · 在线阿瓦隆 + AI 玩家(开发中)
+- [GameMaster](https://github.com/Adamchen566/GameMaster) · 在线阿瓦隆 + AI 玩家(开发中) · [在线试玩](https://avalon.jiashao.tech/)
+- [黑胶装盘台](https://github.com/Adamchen566/vinyl-builder) · 听歌打分,排一张自己的黑胶唱片 · [在线使用](https://vinyl.jiashao.tech/)
 
 ### 联系
 
