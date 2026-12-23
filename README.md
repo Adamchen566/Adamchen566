@@ -16,4 +16,4 @@
 
 ### 联系
 
-[个人网站](https://adamchen566.github.io/jiashaochen.github.io/) · [微信](https://adamchen566.github.io/jiashaochen.github.io/assets/img/wechat-qr.png) · [B站](https://space.bilibili.com/392777600) · [小红书](https://www.xiaohongshu.com/user/profile/5fa791970000000001005585) · [X](https://x.com/xhl566)
+[个人网站](https://adamchen566.github.io/jiashaochen.github.io/) · [知集软件官网](https://jiashao.tech/) · [微信](https://adamchen566.github.io/jiashaochen.github.io/assets/img/wechat-qr.png) · [B站](https://space.bilibili.com/392777600) · [小红书](https://www.xiaohongshu.com/user/profile/5fa791970000000001005585) · [X](https://x.com/xhl566)
